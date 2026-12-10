@@ -1,89 +1,42 @@
-## Hi there 👋
+## Welcome to my GitHub :^)
 
-```
-▄▄▄▄▄▄            ▄▄▄▄                 
-██▀█▀██           ██▀█                 
-▓▓ ▓ ▓▓           ▓▓          ▓▓       
-▓▓ ▓ ▓▓ ▄         ▓▓   ▄▄▄▄   ▀▀       
-▒▒ ▒ ▒▒ ▒▒▄▒▒     ▒▒   ▒▒ ▒▒ ▄▄▄▄  ▄▄▄ 
-▒▒ ▒ ▒▒ ▒▒ ▒▒     ▒▒▒  ░░ ░░  ▒▒  ▒▒ ▒ 
-░░   ░░ ░░        ░░   ░░ ░░  ░░  ░░   
-░░   ░░ ░░        ░░   ██ ██  ░░  ░░   
-██   ██ ██        ██▄█ ██▀▀   ██  ██ █ 
-▀▀   ▀▀ ▀▀        ▀▀▀▀ ██    ▀▀▀▀  ▀▀▀ 
-                       ██              
-                       ██              
-
- ▄▄█▀██▄██▀█▄▄  ███▀▀█▄▄        ▄▄█▀█▄▄  ███▀▀█▄▄   ▄█  ▄▄█▀█▄▄ 
-█▓█  ▐█▓█  ▐█▓█ █▓█  ▐█▓█      █▓█▌ ▐█▓█ █▓█  ▐█▓█ █▓█ █▓█▌ ▐█▓█
-█▒█   █▒█   █▒█ █▒█   █▒█      █▒█   █▒█ █▒█   █▒█ █▒█ █▒█   █▒█
-█░█   █░█   █░█ █░█  ▄██▀      █░█   ▀▀▀ █░█  ▄██▀ █░█ █░█   ▀▀▀
-█ █   █ █   █ █ █ █▀▀██▄       █ █▀▀     █ █▀▀▀▀   █ █ █ █      
-█░█    ▀█   █░█ █░█   █░█      █░█   ▄▄▄ █░█       █░█ █░█   ▄▄▄
-█▒█         █▒█ █▒█   █▒█      █▒█   █▒█ █▒█       █▒█ █▒█   █▒█
-█▓█         █▓█ █▓█   █▓█      █▓█▌ ▐█▓█ █▓█       █▓█ █▓█▌ ▐█▓█
- ▀█         █▀  █▀     ▀█       ▀▀█▄█▀▀  █▀        █▀   ▀▀█▄█▀▀ 
-
-ooo        ooooo               oooooooooooo             o8o            
-`88.       .888'               `888'     `8             `"'            
- 888b     d'888  oooo d8b       888         oo.ooooo.  oooo   .ooooo.  
- 8 Y88. .P  888  `888""8P       888oooo8     888' `88b `888  d88' `"Y8 
- 8  `888'   888   888           888    "     888   888  888  888       
- 8    Y     888   888           888       o  888   888  888  888   .o8 
-o8o        o888o d888b         o888ooooood8  888bod8P' o888o `Y8bod8P' 
-                                             888                       
-                                            o888o                      
-                                                                       
-    ...     ..      ..                           ..      .                      .              
-  x*8888x.:*8888: -"888:                      x88f` `..x88. .>                 @88>            
- X   48888X `8888H  8888      .u    .       :8888   xf`*8888%   .d``           %8P             
-X8x.  8888X  8888X  !888>   .d88B :@8c     :8888f .888  `"`     @8Ne.   .u      .          .   
-X8888 X8888  88888   "*8%- ="8888f8888r    88888' X8888. >"8x   %8888:u@88N   .@88u   .udR88N  
-'*888!X8888> X8888  xH8>     4888>'88"     88888  ?88888< 888>   `888I  888. ''888E` <888'888k 
-  `?8 `8888  X888X X888>     4888> '       88888   "88888 "8%     888I  888I   888E  9888 'Y"  
-  -^  '888"  X888  8888>     4888>         88888 '  `8888>        888I  888I   888E  9888      
-   dx '88~x. !88~  8888>    .d888L .+      `8888> %  X88!       uW888L  888'   888E  9888      
- .8888Xf.888x:!    X888X.:  ^"8888*"        `888X  `~""`   :   '*88888Nu88P    888&  ?8888u../ 
-:""888":~"888"     `888*"      "Y"            "88k.      .~    ~ '88888F`      R888"  "8888P'  
-    "~'    "~        ""                         `""*==~~`         888 ^         ""      "P'    
-                                                                  *8E                          
-                                                                  '8>                          
-                                                                   "        
-                                                                   
- ██████   ██████              ██████████            ███          
-▒▒██████ ██████              ▒▒███▒▒▒▒▒█           ▒▒▒           
- ▒███▒█████▒███  ████████     ▒███  █ ▒  ████████  ████   ██████ 
- ▒███▒▒███ ▒███ ▒▒███▒▒███    ▒██████   ▒▒███▒▒███▒▒███  ███▒▒███
- ▒███ ▒▒▒  ▒███  ▒███ ▒▒▒     ▒███▒▒█    ▒███ ▒███ ▒███ ▒███ ▒▒▒ 
- ▒███      ▒███  ▒███         ▒███ ▒   █ ▒███ ▒███ ▒███ ▒███  ███
- █████     █████ █████        ██████████ ▒███████  █████▒▒██████ 
-▒▒▒▒▒     ▒▒▒▒▒ ▒▒▒▒▒        ▒▒▒▒▒▒▒▒▒▒  ▒███▒▒▒  ▒▒▒▒▒  ▒▒▒▒▒▒  
-                                         ▒███                    
-                                         █████                   
-                                        ▒▒▒▒▒      
-
-▄▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄        ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄▄▄    ▄▄▄▄▄▄▄▄▄▄▄ 
-▀▄▄    ▀▀▀    ▄▄▀ ▀▄▄        ▀▀▄      ▀▄▄          ▐▐▌▀▄▄        ▀▀▄▀▄▄  ▄▄▀  ▄▀▀▀       ▀██ 
- ▐▓  █▄   ▄█  ██   ▐▓  ▒▄▄█▀  ██       ▐▓  ▒▄▀▀▀▀▄▄▄▀  ▐▓  ▒▄▄█▀  ██ ▐▓  ▒█  ▐▒   ▄▄▀▀▄▄▄ ██ 
- ▐▒  ██▄▄▄▀▓░░██   ▐▒░ ░▀▀  ▄▄▀        ▐▒░ ▀▀▀▀██      ▐▒░░░▀▀  ▄▄▀  ▐▒░ ██  ▌▌  ▒█     ▀▀▀▀ 
- ▐▒░░██   ▐▒████   ▐▒▒░▄█▀▄▀█▄▀▄       ▐░▒█▒▄▀▀▄▀▀▄▀▄  ▐▒▒▒▄█▀▄▀▀    ▐░▒███  ▐▒  ▀█   ▄▀▀▀▄  
- ▐░▒▒██   ▐░▓▒██   ▐░▓▓▄▄  ▌▐▓▌▐▌      ▐█▓▓▀▀▀▀▀▓▓▒▐▐▌ ▐░▓▓▄▄▀       ▐█▓▓██   ▄▄░▒▀▀▀▀▀▓▓▒▀▀▄
- ▐░▒▒██ ▄▀█▄▄▄▄█▀▄▄▀▀███▄▀▄▒▒▓██      ▀░▄▄▄▄▄▄▄▄█▓▒░██▄▀▀████▀▄     ▀░▄█▄▄█▀▄  ▀▄▄▄▄▄▄▄▄▄▄▄▀ 
-▀░▄▄▓██            ▀▀▀▀▀▀  ▄▄▒▒▀▀▄             ▀▀▀▀▀▀  ▀▀▀▀▀▀▀       ▐█▄▀                    
-   ▀▄██                     ▀▀▀▀▀                                                            
+```diff
++ ooo        ooooo               oooooooooooo             o8o            
++ `88.       .888'               `888'     `8             `"'            
++  888b     d'888  oooo d8b       888         oo.ooooo.  oooo   .ooooo.  
++  8 Y88. .P  888  `888""8P       888oooo8     888' `88b `888  d88' `"Y8 
++  8  `888'   888   888           888    "     888   888  888  888       
++  8    Y     888   888           888       o  888   888  888  888   .o8 
++ o8o        o888o d888b         o888ooooood8  888bod8P' o888o `Y8bod8P' 
++                                              888                       
++                                             o888o                      
 ```
 
-<!--
-**FlipJh/FlipJh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1200&color=3FB950&center=true&vCenter=true&width=600&lines=Cybersecurity+Student+%40+Frans+Schartau" alt="Typing intro" />
 
-Here are some ideas to get you started:
+### `$ whoami`
+ 
+```yaml
+name: Filip J
+alias: Awesome computer guy
+location: Stockholm, Sweden
+studying: Cybersecurity @ Frans Schartau
+into: [network security, scripting, PC building & tweaking, local AI, tinkering, epic gaming]
+```
+### `$ /who`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```yaml
+faction: Horde            # lok'tar ogar!
+race: Tauren              # /moo
+class: Hunter             # get_rekt.scrub
+level: 25                 # my back hurts
+role: Pull everything, Feign Death
+pet: Bear - loyal, hungry, always on Growl
+status: LFG, will bring epic bacon
+```
+
+### `$ cat tech_stack.txt`
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,bash,powershell,linux,windows,github,vscode,raspberrypi" height="32" alt="Tech stack" /> <img src="https://www.google.com/s2/favicons?domain=worldofwarcraft.blizzard.com&sz=128" height="32" alt="World of Warcraft" /> <img src="https://www.google.com/s2/favicons?domain=diablo4.blizzard.com&sz=128" height="32" alt="Diablo IV" />
+</p>
