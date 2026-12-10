@@ -35,7 +35,7 @@ pet: Bear - loyal, hungry, always on Growl
 status: LFG, will bring epic bacon
 ```
 
-### `$ cat tech_stack.txt`
+### `$ cat my_tech_stack.txt`
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,bash,powershell,linux,windows,github,vscode,raspberrypi" height="32" alt="Tech stack" /> <img src="https://www.google.com/s2/favicons?domain=worldofwarcraft.blizzard.com&sz=128" height="32" alt="World of Warcraft" /> <img src="https://www.google.com/s2/favicons?domain=diablo4.blizzard.com&sz=128" height="32" alt="Diablo IV" />
