@@ -19,7 +19,7 @@
 ```yaml
 name: Filip J
 alias: Awesome computer guy
-location: Stockholm, Sweden
+location: Stocktown, Sweden
 studying: Cybersecurity @ Frans Schartau
 into: [network security, scripting, PC building & tweaking, local AI, tinkering, epic gaming]
 ```
