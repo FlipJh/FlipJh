@@ -23,7 +23,18 @@ location: Stocktown, Sweden
 studying: Cybersecurity @ Frans Schartau
 into: [network security, scripting, PC building & tweaking, local AI, tinkering, epic gaming]
 ```
-### `$ /who`
+
+### `$ cat my_tech_stack.txt`
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,bash,powershell,linux,kali,windows,github,vscode,raspberrypi" height="32" alt="Tech stack" /> <img src="https://www.google.com/s2/favicons?domain=wireshark.org&sz=128" height="32" alt="Wireshark" /> <img src="https://www.google.com/s2/favicons?domain=image-line.com&sz=128" height="32" alt="FL Studio" /> <img src="https://www.google.com/s2/favicons?domain=worldofwarcraft.blizzard.com&sz=128" height="32" alt="World of Warcraft" /> <img src="https://www.google.com/s2/favicons?domain=diablo4.blizzard.com&sz=128" height="32" alt="Diablo IV" />  
+</p>
+
+
+<details>
+<summary>FTH</summary>
+
+### `/who`
 
 ```yaml
 faction: Horde            # lok'tar ogar!
@@ -34,9 +45,4 @@ role: Pull everything, Feign Death
 pet: Bear - loyal, hungry, always on Growl
 status: LFG, will bring epic bacon
 ```
-
-### `$ cat my_tech_stack.txt`
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,bash,powershell,linux,kali,windows,github,vscode,raspberrypi" height="32" alt="Tech stack" /> <img src="https://www.google.com/s2/favicons?domain=wireshark.org&sz=128" height="32" alt="Wireshark" /> <img src="https://www.google.com/s2/favicons?domain=image-line.com&sz=128" height="32" alt="FL Studio" /> <img src="https://www.google.com/s2/favicons?domain=worldofwarcraft.blizzard.com&sz=128" height="32" alt="World of Warcraft" /> <img src="https://www.google.com/s2/favicons?domain=diablo4.blizzard.com&sz=128" height="32" alt="Diablo IV" />  
-</p>
+</details>
